@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.lab4city.ui.home.HomeFragment"
+        android:label="Главная"/>
+
+
+    <fragment
+        android:id="@+id/coffeeCategory"
+        android:name="com.example.lab4city.ui.category.CategoryListFragment"
+        android:label="Кофейни">
+        <argument
+            android:name="categoryId"
+            app:argType="string"
+            android:defaultValue="coffee" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/restaurantCategory"
+        android:name="com.example.lab4city.ui.category.CategoryListFragment"
+        android:label="Рестораны">
+        <argument
+            android:name="categoryId"
+            app:argType="string"
+            android:defaultValue="restaurant" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/parkCategory"
+        android:name="com.example.lab4city.ui.category.CategoryListFragment"
+        android:label="Парки">
+        <argument
+            android:name="categoryId"
+            app:argType="string"
+            android:defaultValue="park" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/childrenCategory"
+        android:name="com.example.lab4city.ui.category.CategoryListFragment"
+        android:label="Детям">
+        <argument
+            android:name="categoryId"
+            app:argType="string"
+            android:defaultValue="children" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/mallCategory"
+        android:name="com.example.lab4city.ui.category.CategoryListFragment"
+        android:label="ТЦ">
+        <argument
+            android:name="categoryId"
+            app:argType="string"
+            android:defaultValue="mall" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/aboutFragment"
+        android:name="com.example.lab4city.ui.about.AboutFragment"
+        android:label="О приложении" />
+
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.example.lab4city.ui.settings.SettingsFragment"
+        android:label="Настройки" />
+
+    <fragment
+        android:id="@+id/detailFragment"
+        android:name="com.example.lab4city.ui.DetailFragment"
+        android:label="Детали">
+        <argument
+            android:name="itemId"
+            app:argType="integer" />
+    </fragment>
+
+    <action
+        android:id="@+id/action_category_to_detail"
+        app:destination="@id/detailFragment" />
+</navigation>
