@@ -1,3 +1,28 @@
 <resources>
-    <string name="app_name">Lab4City</string>
+    <string name="app_name">Lab4City: Ижевск</string>
+    <string name="welcome">Добро пожаловать в Ижевск!</string>
+    <string name="home_description">Откройте для себя лучшие места нашего города.</string>
+    <string name="about_text">Приложение Lab4City создано в учебных целях. Рекомендации по городу Ижевску.</string>
+    <string name="settings_text">Здесь могли бы быть настройки темы или уведомлений.</string>
+    <string name="icon_desc">Иконка места</string>
+
+    <!-- Быстрый переход на главном экране -->
+    <string name="quick_nav">Быстрый переход:</string>
+    <string name="btn_coffee">☕ Кофейни</string>
+    <string name="btn_restaurant">🍽️ Рестораны</string>
+    <string name="btn_park">🌳 Парки</string>
+    <string name="btn_children">🧸 Детям</string>
+    <string name="btn_mall">🛍️ Торговые центры</string>
+
+    <!-- Меню навигации -->
+    <string name="menu_home">Главная</string>
+    <string name="menu_coffee">Кофейни</string>
+    <string name="menu_restaurant">Рестораны</string>
+    <string name="menu_park">Парки</string>
+    <string name="menu_children">Детям</string>
+    <string name="menu_children_alt">Детские места</string>
+    <string name="menu_mall">Торговые центры</string>
+    <string name="menu_other">Прочее</string>
+    <string name="menu_about">О приложении</string>
+    <string name="menu_settings">Настройки</string>
 </resources>

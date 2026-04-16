@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@id/coffeeCategory"
+        android:title="@string/menu_coffee"
+        android:icon="@drawable/ic_coffee" />
+    <item
+        android:id="@id/restaurantCategory"
+        android:title="@string/menu_restaurant"
+        android:icon="@drawable/ic_restaurant" />
+    <item
+        android:id="@id/parkCategory"
+        android:title="@string/menu_park"
+        android:icon="@drawable/ic_park" />
+    <item
+        android:id="@id/childrenCategory"
+        android:title="@string/menu_children"
+        android:icon="@drawable/ic_children" />
+    <item
+        android:id="@id/mallCategory"
+        android:title="@string/menu_mall"
+        android:icon="@drawable/ic_mall" />
+</menu>
